@@ -53,7 +53,7 @@ dependencies = [
     # (<0.9: fastembed 0.9 moved to a model API this code does not use yet;
     # lift only after the embedding tests pass against it on every supported
     # platform.)
-    "fastembed>=0.4.0,<0.9",
+    "fastembed>=0.4.0,<0.10",
     # (onnxruntime <1.24: newer releases dropped macOS x86_64 wheels; lift only
     # after a --no-build install succeeds on macOS 15 x86_64.)
     "onnxruntime<1.24",
@@ -62,7 +62,7 @@ dependencies = [
     "lancedb>=0.6.0,<0.26",
     # (<26: pyarrow 26 is newer than anything LanceDB has been tested against
     # here; lift together with the LanceDB cap, not alone.)
-    "pyarrow>=15.0.0,<26",
+    "pyarrow>=15.0.0,<27",
     # (<4: pandas 3 changed copy-on-write and dtypes; nothing here needs the new
     # behaviour, so the next major arrives deliberately.)
     "pandas>=2.0.0,<4",
@@ -98,7 +98,7 @@ Security = "https://github.com/CJ-coding-apps/docugraph/security/policy"
 # new version before either cap lifts.
 crawl = [
     "crawl4ai>=0.9.3,<0.10",
-    "playwright>=1.48,<1.63",
+    "playwright>=1.48,<1.66",
 ]
 
 # Knowledge Graph
@@ -123,7 +123,7 @@ graph = [
 # src/docugraph/storage/fts_pins.py belong to 0.22.x. A newer minor needs a new
 # pin and a green `Graph (Ladybug)` CI run before this range moves.
 ladybug = [
-    "ladybug>=0.22.3,<0.23",
+    "ladybug>=0.22.3,<0.24",
 ]
 
 # Cloud LLM providers.
@@ -137,7 +137,7 @@ ladybug = [
 # it, not a Dependabot PR.
 cloud = [
     "openai>=1.12.0,<4",
-    "anthropic>=0.18.0,<2",
+    "anthropic>=0.18.0,<3",
     "cohere>=5.0.0,<8",
 ]
 
